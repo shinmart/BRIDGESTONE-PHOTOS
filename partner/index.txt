@@ -45,4 +45,9 @@ BRIDGESTONE WC7000 зимние с шипами.png
 BRIDGESTONE WEATHER CONTROL A005 EVO летние.png
 PROFILE QUAD.png
 cloudinary/PROFILE_QUAD-13_as1d1f.png
+cloudinary/PROFILE_QUAD-15_kibjmq.png
+cloudinary/PROFILE_QUAD-16_qukqto.png
+cloudinary/PROFILE_QUAD-17_aomju4.png
+cloudinary/PROFILE_QUAD-5_v0gezo.png
+cloudinary/PROFILE_QUAD-6_rz5ur2.png
 cloudinary/PROFILE_QUAD-8_dbhfte.png
